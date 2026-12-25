@@ -1,0 +1,8 @@
+ls
+rm
+mv
+mkdir
+rmdir
+cd
+.. = previous folder
+ = parent folder
