@@ -1,1 +1,5 @@
-distances
+distances = {
+    "Voyager 1": "163",
+    "Voyager 2": "136",
+    "Pioneer 10": "80"
+}
