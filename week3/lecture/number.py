@@ -9,7 +9,7 @@ try:
 except ValueError:
     print("x is not an integer")
 
-# Introducing Try and Except
+# Introducing NameError
 try:
     x = int(input("What's x? "))
     print(f"x is {x}")
