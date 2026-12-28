@@ -133,7 +133,7 @@
 
 # main()
 
-# Introducing "pass"
+# Refining function to make it more reusable
 def main():
     x = get_int("What's x? ")
     print(f"x is {x}")
