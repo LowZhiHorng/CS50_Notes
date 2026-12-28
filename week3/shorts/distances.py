@@ -59,7 +59,7 @@ def main():
     try:
         au = float(distances[spacecraft])
     except KeyError:
-        print(f"'{spacecraft}'")
+        print(f"'{spacecraft}' is not in dictionary")
     except ValueError:
         print(f"Can't convert '{distances[spacecraft]}' to a float")
         return
