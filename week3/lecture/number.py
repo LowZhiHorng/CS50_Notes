@@ -26,7 +26,7 @@
 #     print(f"x is {x}")
 
 # Introducing loop in try and except
-# Case
+# Case 1
 while True:
     try:
         x = int(input("What's x? "))
