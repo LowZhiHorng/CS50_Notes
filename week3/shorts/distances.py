@@ -1,4 +1,4 @@
-# # Introducing MemoryError, with input ""
+# # Introducing MemoryError, with input "Voyager 1"
 # distances = {
 #     "Voyager 1": "163",
 #     "Voyager 2": "136",
