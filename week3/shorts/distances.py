@@ -43,7 +43,7 @@
 
 # main()
 
-# Introducing try and except (handle multiple ex)
+# Introducing try and except (handle multiple error)
 distances = {
     "Voyager 1": "163",
     "Voyager 2": "136",
