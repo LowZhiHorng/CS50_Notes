@@ -10,4 +10,7 @@ distances = {
 def main():
     spacecraft = input("Enter a spacecraft: ")
     m = convert(distances[spacecraft])
-    print(f"{m}")
+    print(f"{m} m away")
+
+
+main()
