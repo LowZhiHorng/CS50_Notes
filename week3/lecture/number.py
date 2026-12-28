@@ -49,7 +49,8 @@
 
 # Case 3 (Using function)
 def main():
-    x = ger
+    x = get_int()
+    print(f"x is {x}")
 
 
 def get_int():
