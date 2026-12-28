@@ -32,4 +32,6 @@ while True:
     except ValueError:
         print("x is not an integer")
     else:
-        brea
+        break
+
+print(f"{x}")
