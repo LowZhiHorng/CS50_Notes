@@ -55,6 +55,7 @@ distances = {
 
 def main():
     spacecraft = input("Enter a spacecraft: ")
+    
     try:
         au = float(distances[spacecraft])
     except ValueError:
