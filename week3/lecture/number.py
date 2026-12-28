@@ -3,3 +3,7 @@ x = int(input("What's x? "))
 print(f"x is {x}")
 
 # Introducing Try and Except
+try:
+    x = int(input("What's x? "))
+except ValueError:
+    
