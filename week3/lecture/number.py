@@ -97,8 +97,6 @@ def get_int():
             return x
         except ValueError:
             print("x is not an integer")
-        else:
-            return x
 
 
 main()
