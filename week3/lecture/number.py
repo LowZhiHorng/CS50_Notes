@@ -25,7 +25,7 @@
 # else:
 #     print(f"x is {x}")
 
-# Introducing else in try and except
+# Introducing loop in try-except
 try:
     x = int(input("What's x? "))
 except ValueError:
