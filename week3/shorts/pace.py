@@ -7,7 +7,7 @@ def get_pace(miles, minutes):
     if not minutes > 0:
         # Introducing raise for errors
         # Able to add customised error message
-        raise ValueError("Invalid value for minutes.")
+        raise ValueError("Minutes must be greater than 0.")
 
     return minutes / miles
 
