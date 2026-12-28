@@ -5,3 +5,7 @@ distances = {
     "New Horizons": "58",
     "Pioneer 11": "44 AU"
 }
+
+
+def main():
+    spacecraft = input("Enter a spacecraft")
