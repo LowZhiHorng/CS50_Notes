@@ -1,5 +1,4 @@
-
-
+# Introducing Python Debugger
 def main():
     height = int(input("Height: "))
     pyramid(height)
