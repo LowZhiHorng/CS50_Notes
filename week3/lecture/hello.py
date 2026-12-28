@@ -1,1 +1,2 @@
-print("hello, world")
+# # Demonstrating SyntaxError
+# print("hello, world)
