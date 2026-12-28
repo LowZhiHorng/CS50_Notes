@@ -17,7 +17,7 @@
 
 # print(f"x is {x}")
 
-# Introducing NameError
+# Introducing else in 
 try:
     x = int(input("What's x? "))
 except ValueError:
