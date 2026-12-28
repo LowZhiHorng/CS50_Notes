@@ -5,7 +5,7 @@ def main():
 
 def pyramid(n):
     for i in range(n + 1):
-        print("#" * (i + 1))
+        print("#" * i)
 
 
 
