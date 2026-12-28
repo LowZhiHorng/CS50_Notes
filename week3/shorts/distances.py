@@ -14,7 +14,7 @@ def main():
 
 
 def convert(au):
-    return au * 14
+    return au * 149597
 
 
 main()
