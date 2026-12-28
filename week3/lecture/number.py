@@ -66,7 +66,6 @@
 
 # main()
 
-
 # Case 3 (Using function)
 def main():
     x = get_int()
