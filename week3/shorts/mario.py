@@ -1,2 +1,2 @@
 def main():
-    height = int(input(""))
+    height = int(input("Height:"))
