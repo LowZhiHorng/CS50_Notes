@@ -58,7 +58,7 @@ def main():
     try:
         au = float(distances[spacecraft])
     except ValueError:
-        
+        print(f"")
     m = convert(au)
     print(f"{m} m away")
 
