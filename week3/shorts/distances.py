@@ -33,7 +33,7 @@ distances = {
 def main():
     spacecraft = input("Enter a spacecraft: ")
     au = float(distances[spacecraft])
-    m = convert(distances[spacecraft])
+    m = convert(au)
     print(f"{m} m away")
 
 
