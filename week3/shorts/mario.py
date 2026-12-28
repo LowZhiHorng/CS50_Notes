@@ -1,2 +1,3 @@
 def main():
-    height = int(input("Height:"))
+    height = int(input("Height: "))
+    pyramid(height)
