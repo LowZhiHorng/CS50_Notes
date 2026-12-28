@@ -60,7 +60,8 @@ def get_int():
         except ValueError:
             print("x is not an integer")
         else:
-            return x
+            break
+    return x
 
 
 main()
