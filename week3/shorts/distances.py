@@ -55,7 +55,10 @@ distances = {
 
 def main():
     spacecraft = input("Enter a spacecraft: ")
-    au = float(distances[spacecraft])
+    try:
+        au = float(distances[spacecraft])
+    except ValueError:
+        
     m = convert(au)
     print(f"{m} m away")
 
