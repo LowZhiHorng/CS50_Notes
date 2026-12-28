@@ -1,5 +1,5 @@
 def main():
-    pace = get_pace(miles=26.2, minutes=0)
+    pace = get_pace(miles=26.2, minutes=180)
     print(f"You need to run each mile in {round(pace, 2)} minutes.")
 
 
