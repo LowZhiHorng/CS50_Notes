@@ -48,4 +48,8 @@ while True:
 print(f"x is {x}")
 
 # Case 3 (Using function)
-def main()
+def main():
+    ...
+
+
+main()
