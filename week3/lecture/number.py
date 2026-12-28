@@ -36,3 +36,16 @@ while True:
         break
 
 print(f"x is {x}")
+
+# Case 2
+
+# Introducing loop in try and except
+while True:
+    try:
+        x = int(input("What's x? "))
+    except ValueError:
+        print("x is not an integer")
+    else:
+        break
+
+print(f"x is {x}")
