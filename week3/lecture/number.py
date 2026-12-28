@@ -101,7 +101,7 @@
 
 # main()
 
-# Case 5 (Using function)
+# Case 6 (Using function)
 def main():
     x = get_int()
     print(f"x is {x}")
