@@ -34,4 +34,4 @@ while True:
     else:
         break
 
-print(f"{x}")
+print(f"x is {x}")
