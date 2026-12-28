@@ -49,7 +49,7 @@
 
 # Case 3 (Using function)
 def main():
-    ...
+    x = ger
 
 
 def get_int():
