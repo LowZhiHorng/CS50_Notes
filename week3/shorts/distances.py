@@ -42,5 +42,3 @@
 
 
 # main()
-
-# Introducing MemoryError, with input "Voyager 1"
