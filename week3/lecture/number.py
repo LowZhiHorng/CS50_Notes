@@ -3,7 +3,8 @@
 # print(f"x is {x}")
 
 # Introducing Try and Except
-try: 
-    print(f"x is {int(input("What's x? "))}")
+try:
+    x = int(input("What's x? "))
+    print(f"x is {x}")
 except ValueError:
     print("x is not an integer")
