@@ -5,6 +5,7 @@ def main():
 
 def get_pace(miles, minutes):
     if not minutes > 0:
+        # Introducing raise for errors
         raise ValueError("")
 
     return minutes / miles
