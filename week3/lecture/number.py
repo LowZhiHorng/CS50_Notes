@@ -142,7 +142,7 @@ def main():
 def get_int(prompt):
     while True:
         try:
-            return int(input("What's x? "))
+            return int(input(prompt))
         except ValueError:
             pass
 
