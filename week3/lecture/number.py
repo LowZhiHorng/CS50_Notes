@@ -117,7 +117,7 @@
 
 # main()
 
-# Case 7 (Using function)
+# Introducing "pass"
 def main():
     x = get_int()
     print(f"x is {x}")
