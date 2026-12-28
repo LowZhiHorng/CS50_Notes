@@ -52,7 +52,11 @@ def main():
     ...
 
 
-def get_int()
+def get_int():
+    while True:
+        try:
+            x = int(input("What's x? "))
+            
 
 
 main()
