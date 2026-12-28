@@ -139,7 +139,7 @@ def main():
     print(f"x is {x}")
 
 
-def get_int(s):
+def get_int(prompt):
     while True:
         try:
             return int(input("What's x? "))
