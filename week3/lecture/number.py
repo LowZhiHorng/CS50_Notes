@@ -17,10 +17,10 @@
 
 # print(f"x is {x}")
 
-# # Introducing NameError
-# try:
-#     x = int(input("What's x? "))
-# except ValueError:
-#     print("x is not an integer")
+# Introducing NameError
+try:
+    x = int(input("What's x? "))
+except ValueError:
+    print("x is not an integer")
 
-# print(f"x is {x}")
+print(f"x is {x}")
