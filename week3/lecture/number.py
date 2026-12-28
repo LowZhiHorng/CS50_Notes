@@ -52,4 +52,7 @@ def main():
     ...
 
 
+def get_int()
+
+
 main()
