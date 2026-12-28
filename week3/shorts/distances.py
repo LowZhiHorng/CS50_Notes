@@ -29,7 +29,7 @@ distances = {
     "Pioneer 11": "44 AU"
 }
 
-
+# Adding 
 def main():
     spacecraft = input("Enter a spacecraft: ")
     au = float(distances[spacecraft])
