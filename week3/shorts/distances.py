@@ -43,3 +43,4 @@
 
 # main()
 
+# Introducing try and except
