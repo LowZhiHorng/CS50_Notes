@@ -9,4 +9,4 @@ distances = {
 
 def main():
     spacecraft = input("Enter a spacecraft: ")
-    m = convert
+    m = convert(distances)
