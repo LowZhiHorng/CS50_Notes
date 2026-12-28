@@ -84,7 +84,7 @@
 
 # main()
 
-# Case 4 (Using function)
+# Case 5 (Using function)
 def main():
     x = get_int()
     print(f"x is {x}")
