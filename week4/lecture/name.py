@@ -2,10 +2,10 @@
 import sys
 
 # Case 1
-# try:
-#     print("Hello, my name is", sys.argv[1])
-# except IndexError:
-#     print("Too few arguments")
+try:
+    print("Hello, my name is", sys.argv[1])
+except IndexError:
+    print("Too few arguments")
 
 # Case 2
 if len(sys.argv) < 2:
