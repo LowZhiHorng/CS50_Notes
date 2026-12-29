@@ -3,6 +3,7 @@ import requests
 
 def main():
     print("Search the Art Institute of Chicago!")
+    artist = input("Artist: ")
 
     headers = {
         "AIC-User-Agent": "course-project (you@example.com)",
@@ -10,7 +11,7 @@ def main():
     }
     try:
         response = requests.get(
-            "https://api.artic.edu/api/v1/artworks/search", {"q": "Monet"}, headers=headers,
+            "https://api.artic.edu/api/v1/artworks/search", {"q": artist}, headers=headers,
             )
         # Raise HTTP Error when not success
         response.raise_for_status()
