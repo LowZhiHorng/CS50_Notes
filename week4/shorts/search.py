@@ -37,8 +37,8 @@
 
 # Importing function from other package
 # Case 1
-from week4.shorts.museum.artworks import get_artworks
-from week4.shorts.museum.artists import get_artists
+from museum.artists import get_artists
+from museum.artworks import get_artworks
 
 
 def main():
