@@ -35,7 +35,7 @@
 
 # main()
 
-# Importing function from other modules
+# Importing function from other package
 # Case 1
 from artworks import get_artworks
 from artists import get_artists
