@@ -23,9 +23,16 @@ import sys
 
 # print("Hello, my name is", sys.argv[1])
 
-# Case 4 (multiple arguments)
+# # Case 4 (multiple arguments)
+# if len(sys.argv) < 2:
+#     sys.exit("Too few arguments")
+
+# for arg in sys.argv:
+#     print("Hello, my name is", arg)
+
+# Case 5 (multiple arguments)
 if len(sys.argv) < 2:
     sys.exit("Too few arguments")
 
-for arg in sys.argv:
+for arg in sys.argv[1:]:
     print("Hello, my name is", arg)
