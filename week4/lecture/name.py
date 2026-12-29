@@ -34,5 +34,9 @@ import sys
 if len(sys.argv) < 2:
     sys.exit("Too few arguments")
 
-for arg in sys.argv[1:]:
+# # Slicing from item 1
+# for arg in sys.argv[1:]:
+#     print("Hello, my name is", arg)
+# Slicing from the end of list
+for arg in sys.argv[1:-1]:
     print("Hello, my name is", arg)
