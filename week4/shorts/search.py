@@ -24,3 +24,6 @@ def get_artworks(query, limit):
 
     content = response.json()
     return [artwork["title"] for artwork in content["data"]]
+
+
+main()
