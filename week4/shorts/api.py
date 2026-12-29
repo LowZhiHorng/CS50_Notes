@@ -8,7 +8,8 @@ def main():
         "User-Agent": "Mozilla/5.0 (compatible; ArtworksClient/1.0)",
     }
     response = requests.get("https://api.artic.edu/api/v1/artworks/search", headers=headers)
-    print(response.json())
+    content = response.json()
+    print(content)
 
 
 main()
