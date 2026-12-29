@@ -13,10 +13,8 @@ def main():
     # Means might result in ["queen", "queen"]
     print(random.choices(cards, k=2))
 
-        # Randomly choose 2 cards (k=2) from cards
-    # Choose and shuffle WITHOUT elimination
-    # Means might result in ["queen", "queen"]
-    print(random.choices(cards, k=2))
+    # Introducing weights param, which let coders pre-set possibility (add up to 100%)
+    print(random.choices(cards, weights=[75, 20, 5], k=2))
 
 
     # Randomly choose 2 cards (k=2) from cards
