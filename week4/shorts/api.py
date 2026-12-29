@@ -11,7 +11,7 @@ def main():
     }
     try:
         response = requests.get(
-            "https://api.artic.edu/api/v1/artworks/search", {"q": artist}, headers=headers,
+            "https://api.artic.edu/api/v1/artworks/search", {"q": artist}, headers=headers
             )
         # Raise HTTP Error when not success
         response.raise_for_status()
