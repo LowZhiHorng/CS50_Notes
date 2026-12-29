@@ -19,7 +19,7 @@ def main():
     # Means only result in unique choices
     print(random.sample(cards, k=2))
 
-    # Using random.seed() to fix outcome
+    # Using random.seed() to fix outcome, for debugging
     random.seed(0)
     print(random.choices(cards, k=2))
 
