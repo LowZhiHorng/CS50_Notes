@@ -1,4 +1,5 @@
 # Introducing libraries(modules)
 import random
 
-random.choice(["Heads", "Tails"])
+coin = random.choice(["Heads", "Tails"])
+print(coin)
