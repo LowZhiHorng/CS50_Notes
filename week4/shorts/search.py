@@ -37,7 +37,7 @@
 
 # Importing function from other package
 # Case 3 (Using creating package)
-# Move all called file to a folder, create an empty file 
+# Move all called file to a folder, create an empty file named "__init__.py"
 from museum.artists import get_artists
 from museum.artworks import get_artworks
 
