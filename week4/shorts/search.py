@@ -25,11 +25,11 @@ import artworks
 def main():
     artist = input("Artist: ")
     artwork = input("Artwork: ")
-    artists = artists.get_artists(query=artist, limit=3)
-    artworks = artworks.get_artworks(query=artwork, limit=3)
-    for artist in artists:
+    Artists = artists.get_artists(query=artist, limit=3)
+    Artworks = artworks.get_artworks(query=artwork, limit=3)
+    for artist in Artists:
         print(f"* {artist}")
-    for artwork in artworks:
+    for artwork in Artworks:
         print(f"* {artwork}")
 
 
