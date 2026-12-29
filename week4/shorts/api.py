@@ -2,13 +2,16 @@ import requests
 
 
 def main():
-    url = "https://api.artic.edu/api/v1/artworks/search"
+    print("Search the Art Institute of Chicago!")
+
     headers = {
         "AIC-User-Agent": "course-project (you@example.com)",
         "User-Agent": "Mozilla/5.0 (compatible; ArtworksClient/1.0)",
     }
     try:
-        response = requests.get(url=url, headers=headers)
+        response = requests.get(
+            "https://api.artic.edu/api/v1/artworks/search", {"q": "Monet"}, headers=headers,
+            )
         # Raise HTTP Error when not success
         response.raise_for_status()
     except requests.HTTPError:
