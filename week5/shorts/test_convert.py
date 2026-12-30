@@ -15,7 +15,7 @@ def test_error():
 
 # Test for floating points (approximation)
 def test_float_conversion():
-    # Using pytest.approx
+    # Using pytest.approx()
     # Using abs param for +- ans acception
     # Example pytest.approx(1, abs=1), means accept 0 <= 1 <= 2
     assert convert(0.001) == pytest.approx(149597870.691, abs=1e-2)
