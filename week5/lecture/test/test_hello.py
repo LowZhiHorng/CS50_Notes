@@ -1,7 +1,7 @@
 from hello import hello
 
 
-# Create __init__.py for 
+# Create __init__.py for creating test package
 def test_default():
     assert hello() == "hello, world"
 
