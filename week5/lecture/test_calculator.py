@@ -1,10 +1,10 @@
-from calculator import square
+# from calculator import square
 
 
-def main():
-    test_square()
+# def main():
+#     test_square()
 
-# Introducing test
+# # Introducing test
 # # Case 1
 # def test_square():
 #     if square(2) != 4:
@@ -40,12 +40,22 @@ def main():
 #     except AssertionError:
 #         print("0 squared was not 0")
 
-# Case 4
+
+# if __name__ == "__main__":
+#     main()
+
+
+from calculator import square
+
+
+def main():
+    test_square()
+
+# Case 4 (Using pytest)
+# run "pytest test_calculator.py" in terminal
 def test_square():
     assert square(2) == 4
     assert square(3) == 9
-
-
-
-if __name__ == "__main__":
-    main()
+    assert square(-2) == 4
+    assert square(-3) == 9
+    assert square(0) == 0
