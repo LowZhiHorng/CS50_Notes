@@ -32,7 +32,7 @@ main()
 def main():
     difficulty = input("Difficult or Casual? ")
     # Negate bool value using keyword "not"
-    if not(difficulty == "Difficult" or difficulty == "Casual"):
+    if not (difficulty == "Difficult" or difficulty == "Casual"):
         print("Enter a valid difficulty")
         # Execute direct close
         return

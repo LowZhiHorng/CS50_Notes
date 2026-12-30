@@ -1,5 +1,6 @@
 from helpers import get_words, save_counts
 
+
 # Case 1
 def main():
     counts = {}

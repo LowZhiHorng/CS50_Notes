@@ -24,7 +24,7 @@ students = {
     "Hermione": "Gryffindor",
     "Harry": "Gryffindor",
     "Ron": "Gryffindor",
-    "Draco": "Slytherin"
+    "Draco": "Slytherin",
 }
 
 # Case 1
@@ -44,7 +44,11 @@ students = [
     {"name": "Hermione", "house": "Gryffindor", "patronus": "Otter"},
     {"name": "Harry", "house": "Gryffindor", "patronus": "Stag"},
     {"name": "Ron", "house": "Gryffindor", "patronus": "Jack Russell terrier"},
-    {"name": "Draco", "house": "Slytherin", "patronus": None} # Using None instead of ""
+    {
+        "name": "Draco",
+        "house": "Slytherin",
+        "patronus": None,
+    },  # Using None instead of ""
 ]
 
 for student in students:

@@ -21,11 +21,13 @@ def main():
     else:
         print("Odd")
 
+
 # Case 1
 def is_even(n):
     if n % 2 == 0:
         return True
     return False
+
 
 # Case 2
 def is_even(n):
@@ -34,6 +36,7 @@ def is_even(n):
     else:
         return False
 
+
 # Case 3
 def is_even(n):
     if n % 2 == 1:
@@ -41,15 +44,18 @@ def is_even(n):
     else:
         return True
 
+
 # Case 4
 def is_even(n):
     if n % 2 == 1:
         return False
     return True
 
+
 # Case 5
 def is_even(n):
     return True if n % 2 == 0 else False
+
 
 # Case 6
 def is_even(n):

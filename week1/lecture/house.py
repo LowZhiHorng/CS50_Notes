@@ -30,7 +30,7 @@ match name:
         print("Gryffindor")
     case "Draco":
         print("Slytherin")
-    case _: # For those no in case above
+    case _:  # For those no in case above
         print("Who?")
 
 # Case 4

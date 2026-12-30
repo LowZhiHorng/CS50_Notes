@@ -1,5 +1,5 @@
 # Printing "" in ""
-print("Hello, \"friend\"")
+print('Hello, "friend"')
 
 # Ask user for their name -- comment
 name = input("What's your name? ")
@@ -45,12 +45,10 @@ first, last = name.split(" ")
 print(f"Hello, {first}")
 
 
-
-
-
 # Function
 def hello(to):
     print(f"Hello, {to}")
+
 
 name = input("What's your name? ")
 hello(name)

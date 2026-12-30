@@ -31,8 +31,6 @@ print(x + y)
 print(int(input("What's x? ")) + int(input("What's y? ")))
 
 
-
-
 # For floating point values
 x = float(input("What's x? "))
 y = float(input("What's y? "))
@@ -65,24 +63,25 @@ z = x / y
 print(f"{z:.2f}")
 
 
-
-
 # Function
 def main():
     x = int(input("What's x? "))
     print(f"x squared is {square(x)}")
 
+
 # Way 1
 def square(n):
     return n * n
 
+
 # Way 2
 def square(n):
-    return n ** 2 # Raise to power of 2
+    return n**2  # Raise to power of 2
+
 
 # Way 3
 def square(n):
-    return pow(n , 2)
+    return pow(n, 2)
 
 
 main()

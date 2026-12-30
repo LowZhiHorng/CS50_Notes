@@ -7,6 +7,7 @@ def main():
     spacecraft.update({"distance": 0.01, "orbit": "Sun"})
     print(create_report(spacecraft))
 
+
 # Ways to access key-value
 # Case 1
 def create_report(spacecraft):

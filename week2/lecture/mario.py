@@ -7,14 +7,17 @@ print("#")
 for _ in range(3):
     print("#")
 
+
 # Using function 1
 def main():
     print_column(3)
+
 
 # Case 1
 def print_column(height):
     for _ in range(height):
         print("#")
+
 
 # Case 2
 def print_column(height):
@@ -23,18 +26,22 @@ def print_column(height):
 
 main()
 
+
 # Using function 2
 def main():
     print_row(4)
+
 
 # Case 1
 def print_row(width):
     print("?" * width)
 
+
 # Case 2
 def print_row(height):
     for _ in range(height):
         print("?", end="")
+
 
 main()
 
@@ -42,6 +49,7 @@ main()
 # Using function 3
 def main():
     print_square(3)
+
 
 # Case 1
 def print_square(size):
@@ -54,14 +62,16 @@ def print_square(size):
         # Move to new line after done printing bricks,
         # if not, will turn like ##########
         # instead of ###
-                     ###
-                     ###
+        ###
+        ###
         print()
+
 
 # Case 2
 def print_square(size):
     for i in range(size):
         print("#" * size)
+
 
 # Case 3
 def print_square(size):

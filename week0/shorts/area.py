@@ -10,5 +10,4 @@ def main():
     print(str(total) + " square feet")
 
 
-
 main()

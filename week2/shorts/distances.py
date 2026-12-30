@@ -3,8 +3,9 @@ distances = {
     "Voyager 2": 136,
     "Pioneer 10": 80,
     "New Horizons": 58,
-    "Pioneer 11": 44
+    "Pioneer 11": 44,
 }
+
 
 # Using function for dict 1
 def main():
@@ -14,6 +15,7 @@ def main():
 
 
 main()
+
 
 # Using function for dict 1
 def main():

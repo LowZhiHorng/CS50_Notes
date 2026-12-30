@@ -47,6 +47,7 @@ while True:
 
 print(f"x is {x}")
 
+
 # Case 3 (Using function)
 def main():
     x = get_int()
@@ -66,6 +67,7 @@ def get_int():
 
 main()
 
+
 # Case 4 (Using function)
 def main():
     x = get_int()
@@ -84,6 +86,7 @@ def get_int():
 
 main()
 
+
 # Case 5 (Using function)
 def main():
     x = get_int()
@@ -101,6 +104,7 @@ def get_int():
 
 main()
 
+
 # Case 6 (Using function)
 def main():
     x = get_int()
@@ -117,6 +121,7 @@ def get_int():
 
 main()
 
+
 # Introducing "pass"
 def main():
     x = get_int()
@@ -132,6 +137,7 @@ def get_int():
 
 
 main()
+
 
 # Refining function to make it more reusable
 def main():

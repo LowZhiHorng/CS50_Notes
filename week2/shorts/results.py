@@ -1,4 +1,13 @@
-results = ["Mario", "Luigi", "Princess", "Yoshi", "Koopa Troopa", "Toad", "Bowser", "Donkey Kong Jr."]
+results = [
+    "Mario",
+    "Luigi",
+    "Princess",
+    "Yoshi",
+    "Koopa Troopa",
+    "Toad",
+    "Bowser",
+    "Donkey Kong Jr.",
+]
 
 # Add on 1 new elements at the END of list
 results.append("Princess")
