@@ -4,7 +4,7 @@ def main():
 
 
 def hello(to="world"):
-    print("hello,", to)
+    return("hello,", to)
 
 
 if __name__ == "__main__":
