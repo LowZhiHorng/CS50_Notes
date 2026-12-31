@@ -17,7 +17,7 @@ def main():
         img = img.rotate(180)
         # Adding blur filter to img
         img = img.filter(ImageFilter.BLUR)
-        # Another filter, find edges of img
+        # Another filter, find edges of img (turn pic to outline drawing)
         img = img.filter(ImageFilter.FIND_EDGES)
         # Save img with specific filename
         img.save("out.jpeg")
