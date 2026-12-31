@@ -116,7 +116,7 @@
 #     # Using '' instead of "" for accesing value
 #     print(f"{student['name']} is in {student['house']}")
 
-# Case 9
+# Case 9 (Using lambda)
 students = []
 
 with open("students.csv") as file:
@@ -125,13 +125,8 @@ with open("students.csv") as file:
         student = {"name": name, "house": house}
         students.append(student)
 
-
-def get_name(student):
-    return student["name"]
-
-
-# Sorted by keys
-# not key=get_house(), but get_house, the student param wil be filled by the loop-produced(student) and get the key to compare
-for student in sorted(students, key=get_name):
+# Using lambda (anonymous function)
+# lambda (param): (thing to return without "return")
+for student in sorted(students, key=lambda student: student["name"]):
     # Using '' instead of "" for accesing value
     print(f"{student['name']} is in {student['house']}")
