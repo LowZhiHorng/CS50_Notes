@@ -45,8 +45,19 @@
 
 
 # Reading text from files
-with open("names.txt", "r") as file:
-    lines = file.readlines()
+# # Case 1
+# with open("names.txt", "r") as file:
+#     # Return lines as list
+#     lines = file.readlines()
 
-for line in lines:
-    print("hello,", line, end="")
+# for line in lines:
+#     # Way 1 (Either way)
+#     print("hello,", line.rstrip())
+#     # Way 2
+#     print("hello,", line, end="")
+
+# Case 2
+with open("names.txt", "r") as file:
+    # Better and compact way
+    for line in file:
+        print("Hello,", line.rstrip())
