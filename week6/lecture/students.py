@@ -116,17 +116,42 @@
 #     # Using '' instead of "" for accesing value
 #     print(f"{student['name']} is in {student['house']}")
 
-# Case 9 (Using lambda)
+# # Case 9 (Using lambda)
+# students = []
+
+# with open("students.csv") as file:
+#     for line in file:
+#         name, house = line.rstrip().split(",")
+#         student = {"name": name, "house": house}
+#         students.append(student)
+
+# # Using lambda (anonymous function)
+# # lambda (param): (thing to return without "return")
+# for student in sorted(students, key=lambda student: student["name"]):
+#     # Using '' instead of "" for accesing value
+#     print(f"{student['name']} is in {student['house']}")
+
+
+# Introducing csv library
+import csv
+
+
 students = []
 
-with open("students.csv") as file:
-    for line in file:
-        name, home = line.rstrip().split(",")
-        student = {"name": name, "home": home}
-        students.append(student)
+# # Case 1
+# with open("students.csv") as file:
+#     # Read csv file (without bordering ",")
+#     reader = csv.reader(file)
+#     for row in reader:
+#         students.append({"name": row[0], "home": row[1]})
 
-# Using lambda (anonymous function)
-# lambda (param): (thing to return without "return")
+# Case 2
+with open("students.csv") as file:
+    # Read csv file (without bordering ",")
+    reader = csv.reader(file)
+    for name, home in reader:
+        students.append({"name": name, "home": home})
+
 for student in sorted(students, key=lambda student: student["name"]):
     # Using '' instead of "" for accesing value
-    print(f"{student['name']} is from {student['home']}")
+    print(f"{student['name']} is in {student['home']}")
