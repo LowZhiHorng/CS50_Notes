@@ -24,6 +24,10 @@ def main():
             print(round(brightness, 2))
 
             # Writing content into analysis.csv
+            # Case 1 (adding key and values)
+            row["brightness"] = round(brightness, 2)
+            writer.writerow(row)
+            # Case 2 (manual type-in)
             writer.writerow(
                 {
                     "id": row["id"],
