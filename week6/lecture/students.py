@@ -13,13 +13,47 @@
 #         name, house = line.rstrip().split(",")
 #         print(f"{name} is in {house}")
 
-# Case 3 (sorted version)
+# # Case 3 (sorted version using list)
+# students = []
+
+# with open("students.csv") as file:
+#     for line in file:
+#         name, house = line.rstrip().split(",")
+#         students.append(f"{name} is in {house}")
+
+# for student in sorted(students):
+#     print(student)
+
+# # Case 4
+# students = []
+
+# with open("students.csv") as file:
+#     for line in file:
+#         name, house = line.rstrip().split(",")
+#         student = {}
+#         student["name"] = name
+#         student["house"] = house
+#         students.append(student)
+
+# for student in students:
+#     # Using '' instead of "" for accesing value
+#     print(f"{student['name']} is in {student['house']}")
+
+# Case 5 (sorted version 2)
 students = []
 
 with open("students.csv") as file:
     for line in file:
         name, house = line.rstrip().split(",")
-        students.append(f"{name} is in {house}")
+        student = {"name": name, "house": house}
+        students.append(student)
 
-for student in sorted(students):
-    print(student)
+
+def get_name(student):
+    return student["name"]
+
+
+# Sorted by keys
+for student in sorted(students, key=get_name):
+    # Using '' instead of "" for accesing value
+    print(f"{student['name']} is in {student['house']}")
