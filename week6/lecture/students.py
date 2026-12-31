@@ -166,13 +166,21 @@
 #     print(f"{student['name']} is in {student['home']}")
 
 
-# Write data to csv file using csv.writer and writerow
+# Write data to csv file
 import csv
 
 
 name = input("What's your name? ")
 home = input("Where's your home? ")
 
+# # Case 1 (using csv.writer)
+# with open("students.csv", "a") as file:
+#     writer = csv.writer(file)
+#     writer.writerow([name, home])
+
+# Case 2 (using csv.DictWriter)
 with open("students.csv", "a") as file:
-    writer = csv.writer(file)
-    writer.writerow([name, home])
+    # Must specify fieldname param
+    writer = csv.DictWriter(file, fieldnames=["name", "home"])
+    # Ordering doesn't matter, can be in {"home": home, "name": name}
+    writer.writerow({"name": name, "home": home})
