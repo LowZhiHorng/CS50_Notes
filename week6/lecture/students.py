@@ -111,7 +111,7 @@ def get_house(student):
 
 
 # Sorted by keys
-# not key=get_house(), but get_house
+# not key=get_house(), but get_house, the student param wil be filled by the loop-produced(student) and get the key to compare
 for student in sorted(students, key=get_house):
     # Using '' instead of "" for accesing value
     print(f"{student['name']} is in {student['house']}")
