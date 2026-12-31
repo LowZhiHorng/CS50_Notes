@@ -96,7 +96,27 @@
 #     # Using '' instead of "" for accesing value
 #     print(f"{student['name']} is in {student['house']}")
 
-# Case 8 (sorted version 5, by house)
+# # Case 8 (sorted version 5, by house)
+# students = []
+
+# with open("students.csv") as file:
+#     for line in file:
+#         name, house = line.rstrip().split(",")
+#         student = {"name": name, "house": house}
+#         students.append(student)
+
+
+# def get_house(student):
+#     return student["house"]
+
+
+# # Sorted by keys
+# # not key=get_house(), but get_house, the student param wil be filled by the loop-produced(student) and get the key to compare
+# for student in sorted(students, key=get_house):
+#     # Using '' instead of "" for accesing value
+#     print(f"{student['name']} is in {student['house']}")
+
+# Case 9
 students = []
 
 with open("students.csv") as file:
@@ -106,12 +126,12 @@ with open("students.csv") as file:
         students.append(student)
 
 
-def get_house(student):
-    return student["house"]
+def get_name(student):
+    return student["name"]
 
 
 # Sorted by keys
 # not key=get_house(), but get_house, the student param wil be filled by the loop-produced(student) and get the key to compare
-for student in sorted(students, key=get_house):
+for student in sorted(students, key=get_name):
     # Using '' instead of "" for accesing value
     print(f"{student['name']} is in {student['house']}")
