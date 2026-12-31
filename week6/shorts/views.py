@@ -39,7 +39,12 @@ def main():
 
 
 def calculate_brightness(filename):
+    # Open image using pillow library
     with Image.open(filename) as image:
+        # image.convert("L") convert image to grayscale mode, where each pixel become value from 0 - 255
+        # np.array() store pixel val into a 2D array
+        # np.mean() calculate total average of pixel value
+        # / 255 change to value between 0 and 1 (easier interpretation and comparison)
         brightness = np.mean(np.array(image.convert("L"))) / 255
     return brightness
 
