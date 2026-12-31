@@ -161,6 +161,16 @@
 #     for row in reader:
 #         students.append({"name": row["name"], "home": row["home"]})
 
+# # Case 4 (using csv.DictReader)
+# # Relies on header of csv file
+# # Not gonna break even not using other data
+# with open("students.csv") as file:
+#     # Read csv file (without bordering ","), return dict
+#     reader = csv.DictReader(file)
+#     for row in reader:
+#         # Simpler, as row alr in dict
+#         students.append(row)
+
 # for student in sorted(students, key=lambda student: student["name"]):
 #     # Using '' instead of "" for accesing value
 #     print(f"{student['name']} is in {student['home']}")
