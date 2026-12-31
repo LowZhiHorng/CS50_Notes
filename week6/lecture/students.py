@@ -132,26 +132,47 @@
 #     print(f"{student['name']} is in {student['house']}")
 
 
-# Introducing csv library
-import csv
+# # Introducing csv library to read csv
+# import csv
 
 
-students = []
+# students = []
 
-# # Case 1
+# # Case 1 (using csv.reader)
 # with open("students.csv") as file:
-#     # Read csv file (without bordering ",")
+#     # Read csv file (without bordering ","), return list
 #     reader = csv.reader(file)
 #     for row in reader:
 #         students.append({"name": row[0], "home": row[1]})
 
-# Case 2
-with open("students.csv") as file:
-    # Read csv file (without bordering ",")
-    reader = csv.reader(file)
-    for name, home in reader:
-        students.append({"name": name, "home": home})
+# # Case 2 (using csv.reader)
+# with open("students.csv") as file:
+#     # Read csv file (without bordering ","), return list
+#     reader = csv.reader(file)
+#     for name, home in reader:
+#         students.append({"name": name, "home": home})
 
-for student in sorted(students, key=lambda student: student["name"]):
-    # Using '' instead of "" for accesing value
-    print(f"{student['name']} is in {student['home']}")
+# # Case 3 (using csv.DictReader)
+# # Relies on header of csv file
+# # Not gonna break even not using other data
+# with open("students.csv") as file:
+#     # Read csv file (without bordering ","), return dict
+#     reader = csv.DictReader(file)
+#     for row in reader:
+#         students.append({"name": row["name"], "home": row["home"]})
+
+# for student in sorted(students, key=lambda student: student["name"]):
+#     # Using '' instead of "" for accesing value
+#     print(f"{student['name']} is in {student['home']}")
+
+
+# Write data to csv file using csv.writer and writerow
+import csv
+
+
+name = input("What's your name? ")
+home = input("Where's your home? ")
+
+with open("students.csv", "a") as file:
+    writer = csv.writer(file)
+    writer.writerow([name, home])
