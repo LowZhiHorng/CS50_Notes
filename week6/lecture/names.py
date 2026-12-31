@@ -9,11 +9,21 @@
 #     print(f"Hello, {name}")
 
 
-# Case 2 -- Save data on computer
+# # Case 2 -- Save data on computer
+# name = input("What's your name? ")
+# # Open a new file, with specific name, setting mode=w(write)
+# # open(file, mode='r', buffering=-1, encoding=None, errors=None, newline=None, closefd=True, opener=None)
+# file = open("names.txt", "w")
+# # Write the file with name
+# file.write(name)
+# # Save the file
+# file.close()
+
+
+# Case 3
 name = input("What's your name? ")
-# Open a new file, with specific name, setting mode=w(write)
-# open(file, mode='r', buffering=-1, encoding=None, errors=None, newline=None, closefd=True, opener=None)
-file = open("names.txt", "w")
+# Open a new file, with specific name, setting mode=a(append)
+file = open("names.txt", "a")
 # Write the file with name
 file.write(name)
 # Save the file
