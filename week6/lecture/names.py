@@ -8,7 +8,6 @@
 # for name in sorted(names):
 #     print(f"Hello, {name}")
 
-
 # # Case 2 -- Save data on computer
 # name = input("What's your name? ")
 # # Open a new file, with specific name, setting mode=w(write)
@@ -19,12 +18,35 @@
 # # Save the file
 # file.close()
 
+# # Case 3
+# name = input("What's your name? ")
+# # Open a new file, with specific name, setting mode=a(append)
+# file = open("names.txt", "a")
+# # Write the file with name
+# file.write(name)
+# # Save the file
+# file.close()
 
-# Case 3
-name = input("What's your name? ")
-# Open a new file, with specific name, setting mode=a(append)
-file = open("names.txt", "a")
-# Write the file with name
-file.write(name)
-# Save the file
-file.close()
+# # Case 4
+# name = input("What's your name? ")
+# # Open a new file, with specific name, setting mode=a(append)
+# file = open("names.txt", "a")
+# # Write the file with name
+# file.write(f"{name}\n")
+# # Save the file
+# file.close()
+
+# # Case 5
+# name = input("What's your name? ")
+# # Open a new file, with specific name, setting mode=a(append)
+# # Using "with" for not using file.close(), automate close process
+# with open("names.txt", "a") as file:
+#     file.write(f"{name}\n")
+
+
+# Reading text from files
+with open("names.txt", "r") as file:
+    lines = file.readlines()
+
+for line in lines:
+    print("hello,", line, end="")
