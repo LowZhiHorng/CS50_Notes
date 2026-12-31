@@ -8,7 +8,7 @@ def main():
     with open("views.csv", "r") as file:
         reader = csv.DictReader(file)
         for row in reader:
-            brightness = calculate_brightness("{row['id']}.jpeg")
+            brightness = calculate_brightness(f"{row['id']}.jpeg")
             print(row["id"])
             print(brightness)
 
