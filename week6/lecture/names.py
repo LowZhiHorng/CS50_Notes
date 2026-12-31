@@ -77,3 +77,15 @@
 # with open("names.txt") as file:
 #     for line in sorted(file):
 #         print("hello,", line.rstrip())
+
+# Case 5
+names = []
+
+with open("names.txt") as file:
+    for line in file:
+        names.append(line.rstrip())
+
+# sorted(iterable, /, *, key=None, reverse=False)
+# In descending order
+for name in sorted(names, reverse=True):
+    print(f"Hello, {name}")
