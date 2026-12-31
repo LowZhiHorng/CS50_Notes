@@ -121,12 +121,12 @@ students = []
 
 with open("students.csv") as file:
     for line in file:
-        name, house = line.rstrip().split(",")
-        student = {"name": name, "house": house}
+        name, home = line.rstrip().split(",")
+        student = {"name": name, "home": home}
         students.append(student)
 
 # Using lambda (anonymous function)
 # lambda (param): (thing to return without "return")
 for student in sorted(students, key=lambda student: student["name"]):
     # Using '' instead of "" for accesing value
-    print(f"{student['name']} is in {student['house']}")
+    print(f"{student['name']} is from {student['home']}")
