@@ -11,5 +11,9 @@
 
 # Case 2 -- Save data on computer
 name = input("What's your name? ")
-# Open a new file, with specific name
-open("names.txt")
+# Open a new file, with specific name, setting mode=w(write)
+file = open("names.txt", "w")
+# Write the file with name
+file.write(name)
+# Save the file
+file.close()
