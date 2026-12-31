@@ -1,0 +1,15 @@
+# Case 1 -- One Time Program (Data not saved)
+# names = []
+
+# for _ in range(3):
+#     names.append(input("What's your name? "))
+
+# # Introducing sorted() to sort item
+# for name in sorted(names):
+#     print(f"Hello, {name}")
+
+
+# Case 2 -- Save data on computer
+name = input("What's your name? ")
+# Open a new file, with specific name
+open("names.txt")
