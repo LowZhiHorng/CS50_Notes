@@ -56,8 +56,19 @@
 #     # Way 2
 #     print("hello,", line, end="")
 
-# Case 2
-with open("names.txt", "r") as file:
-    # Better and compact way
+# # Case 2
+# with open("names.txt", "r") as file:
+#     # Better and compact way
+#     for line in file:
+#         print("Hello,", line.rstrip())
+
+# Case 3 (sorted version)
+names = []
+
+# Default mode is "r" (read)
+with open("names.txt") as file:
     for line in file:
-        print("Hello,", line.rstrip())
+        names.append(line.rstrip())
+
+for name in sorted(names):
+    print(f"Hello, {name}")
