@@ -196,3 +196,4 @@
 #     writer.writerow({"name": name, "home": home})
 
 
+# Introducing Pillow library for images
