@@ -101,6 +101,10 @@ email = input("What's your email? ").strip()
 # \S == NOT a whitespace char
 # \w == word char (including num and _)
 # \W == NOT a word char
+# A|B == either A or B
+# (...) == a group
+# (?:...) == non capturing version
+# For putting space in pattern, use [a-zA-Z0-9_ ]+ or (\w|\s)+
 if re.search(r"^\w+@\w+\.edu$", email):
     print("Valid")
 else:
