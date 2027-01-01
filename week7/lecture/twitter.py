@@ -28,7 +28,15 @@ url = input("URL: ").strip()
 # username = re.sub(r"^(https?://)?(www\.)?twitter\.com/", "", url)
 # print(f"Username: {username}")
 
-# Case 4
-matches = re.search(r"^https?://(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE)
-if matches:
+# # Case 5 (using re.search)
+# matches = re.search(r"^(https)?://(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE)
+# if matches:
+#     print(f"Username: {matches.group(3)}")
+
+# # Case 6
+# if matches := re.search(r"^(https)?://(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE):
+#     print(f"Username: {matches.group(3)}")
+
+# Case 7 (Using (?:...) to ignore capture)
+if matches := re.search(r"^(?:https)?://(?:www\.)?twitter\.com/(.+)$", url, re.IGNORECASE):
     print(f"Username: {matches.group(1)}")
