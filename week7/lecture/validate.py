@@ -60,8 +60,14 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 4 (Using "\" to escape . from any char)
-# Introducing raw string "r" -- pass in exactly what it is, instead of "f" --format string
+# # Case 4 (Using "\" to escape . from any char)
+# # Introducing raw string "r" -- pass in exactly what it is, instead of "f" --format string
+# if re.search(r".+@.+\.edu", email):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# Case 4 (
 if re.search(r".+@.+\.edu", email):
     print("Valid")
 else:
