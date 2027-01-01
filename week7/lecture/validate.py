@@ -116,13 +116,19 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 10 (recall back re.search flags parm)
-# re.search(pattern, string, flags=0)
-# flags can be:
-# 1. re.IGNORECASE
-# 2. re.MULTILINE
-# 3. re.DOTALL
-if re.search(r"^\w+@\w+\.edu$", email, re.IGNORECASE):
+# # Case 10 (recall back re.search flags parm)
+# # re.search(pattern, string, flags=0)
+# # flags can be:
+# # 1. re.IGNORECASE
+# # 2. re.MULTILINE
+# # 3. re.DOTALL
+# if re.search(r"^\w+@\w+\.edu$", email, re.IGNORECASE):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# Case 11 (using () and | )
+if re.search(r"^\w+@\w+\.\w+\.edu$", email, re.IGNORECASE):
     print("Valid")
 else:
     print("Invalid")
