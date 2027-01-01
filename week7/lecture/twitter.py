@@ -29,6 +29,6 @@ url = input("URL: ").strip()
 # print(f"Username: {username}")
 
 # Case 4
-matches = re.search(r"^(https?://(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE)
+matches = re.search(r"^https?://(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE)
 if matches:
     print(f"Username: {matches.group(1)}")
