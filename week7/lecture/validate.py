@@ -17,12 +17,14 @@
 # else:
 #     print("Invalid")
 
-# Case 3
-email = input("What's your email? ").strip()
+# # Case 3
+# email = input("What's your email? ").strip()
 
-username, domain = email.split("@")
+# username, domain = email.split("@")
 
-if (username) and domain.endswith(".edu"):
-    print("Valid")
-else:
-    print("Invalid")
+# if (username) and domain.endswith(".edu"):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# Introducing re (regular expression -- pattern)
