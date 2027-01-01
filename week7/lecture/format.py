@@ -1,4 +1,9 @@
 # Formatting user input
+# Case 1
 import re
 
-name = input("What's your name? ")
+name = input("What's your name? ").strip()
+if "," in name:
+    last, first = name.split(", ")
+    name = f"{first} {last}"
+print(f"Hello, {name}")
