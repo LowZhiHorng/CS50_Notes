@@ -135,7 +135,6 @@ for student in sorted(students, key=lambda student: student["name"]):
 # Introducing csv library to read csv
 import csv
 
-
 students = []
 
 # Case 1 (using csv.reader)
@@ -178,7 +177,6 @@ for student in sorted(students, key=lambda student: student["name"]):
 
 # Write data to csv file
 import csv
-
 
 name = input("What's your name? ")
 home = input("Where's your home? ")

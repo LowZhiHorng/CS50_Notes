@@ -11,7 +11,9 @@ def main():
 
         # Introducing csv.DictWriter
         # Case 1
-        writer = csv.DictWriter(analysis, fieldnames=["id", "english_title", "japanese_title", "brightness"])
+        writer = csv.DictWriter(
+            analysis, fieldnames=["id", "english_title", "japanese_title", "brightness"]
+        )
         # Case 2 (copying from reader fieldname)
         writer = csv.DictWriter(analysis, fieldnames=reader.fieldnames + ["brightness"])
 
@@ -33,7 +35,7 @@ def main():
                     "id": row["id"],
                     "english_title": row["english_title"],
                     "japanese_title": row["japanese_title"],
-                    "brightness": round(brightness, 2)
+                    "brightness": round(brightness, 2),
                 }
             )
 

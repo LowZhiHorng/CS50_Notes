@@ -1,5 +1,6 @@
 from hello import hello
 
+
 # Case 1
 def test_arguments():
     assert hello("David") == "hello, David"

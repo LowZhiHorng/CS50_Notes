@@ -4,6 +4,7 @@ from calculator import square
 def main():
     test_square()
 
+
 # Introducing test
 # Case 1
 def test_square():
@@ -12,10 +13,12 @@ def test_square():
     if square(3) != 9:
         print("3 squared was not 9")
 
+
 # Case 2
 def test_square():
     assert square(2) == 4
     assert square(3) == 9
+
 
 # Case 3
 def test_square():
@@ -47,6 +50,7 @@ if __name__ == "__main__":
 
 from calculator import square
 
+
 # Case 4 (Using pytest)
 # run "pytest test_calculator.py" in terminal
 def test_square():
@@ -55,6 +59,7 @@ def test_square():
     assert square(-2) == 4
     assert square(-3) == 9
     assert square(0) == 0
+
 
 # Case 5 (Separately)
 def test_positive():
@@ -69,6 +74,7 @@ def test_negative():
 
 def test_zero():
     assert square(0) == 0
+
 
 # Case 6 (Testing Error)
 import pytest
