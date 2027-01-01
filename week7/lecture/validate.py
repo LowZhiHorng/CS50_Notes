@@ -85,10 +85,23 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 7 (Only include what we want)
-# Introducing "-" for a continuous stuff
-# Like a-z, A-Z, 0-9
-if re.search(r"^[a-zA-Z0-9_]+@[a-zA-Z0-9_]+\.edu$", email):
+# # Case 7 (Only include what we want)
+# # Introducing "-" for a continuous stuff
+# # Like a-z, A-Z, 0-9
+# if re.search(r"^[a-zA-Z0-9_]+@[a-zA-Z0-9_]+\.edu$", email):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# Case 8
+# Introducing pattern --part4
+# \d == decimal digit
+# \D == NOT a decimal digit
+# \s == whitespace char
+# \S == NOT a whitespace char
+# \w == word char (including num and _)
+# \W == NOT a word char
+if re.search(r"^\w+@\w+\.edu$", email):
     print("Valid")
 else:
     print("Invalid")
