@@ -128,7 +128,7 @@ email = input("What's your email? ").strip()
 #     print("Invalid")
 
 # Case 11 (using () and | )
-if re.search(r"^\w+@\w+\.\w+\.edu$", email, re.IGNORECASE):
+if re.search(r"^\w+@?(\w+\.)\w+\.edu$", email, re.IGNORECASE):
     print("Valid")
 else:
     print("Invalid")
