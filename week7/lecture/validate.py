@@ -75,3 +75,12 @@ if re.search(r"^.+@.+\.edu$", email):
     print("Valid")
 else:
     print("Invalid")
+
+# Case 6 (excluding unwanted char)
+# Introducing pattern --part3
+# [] == set of characters
+# [^] == complementing the set (char that we don't want)
+if re.search(r"^[^@]+@[^@]+\.edu$", email):
+    print("Valid")
+else:
+    print("Invalid")
