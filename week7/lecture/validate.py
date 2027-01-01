@@ -67,7 +67,7 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 5 (
+# Case 5 (Set start and end for search)
 # Introducing pattern --part2
 # ^ == matches start of string
 # $ == mathes end of string // newline at the end of string
