@@ -27,4 +27,15 @@
 # else:
 #     print("Invalid")
 
+
 # Introducing re (regular expression -- pattern)
+# Case 1
+import re
+
+
+email = input("What's your email? ").strip()
+
+if re.search("@", email):
+    print("Valid")
+else:
+    print("Invalid")
