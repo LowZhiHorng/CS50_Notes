@@ -35,6 +35,7 @@ import re
 email = input("What's your email? ").strip()
 
 # # Case 1
+# re.search(pattern, string, flags=0)
 # if re.search("@", email):
 #     print("Valid")
 # else:
@@ -53,7 +54,13 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 3
+# # Case 3
+# if re.search("..*@..*", email):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# Case 4
 if re.search(".+@.+", email):
     print("Valid")
 else:
