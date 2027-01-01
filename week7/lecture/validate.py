@@ -76,13 +76,19 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 6 (excluding unwanted char)
-# Introducing pattern --part3
-# [] == set of characters
-# [^] == complementing the set (char that we don't want)
-if re.search(r"^[^@]+@[^@]+\.edu$", email):
+# # Case 6 (excluding unwanted char)
+# # Introducing pattern --part3
+# # [] == set of characters
+# # [^] == complementing the set (char that we don't want)
+# if re.search(r"^[^@]+@[^@]+\.edu$", email):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# Case 7 (Only include what we want)
+# Introducing "-" for a continuous stuff
+# Like a-z, A-Z, 0-9
+if re.search(r"^[a-zA-Z0-9_]+@[a-zA-Z0-9_]+\.edu$", email):
     print("Valid")
 else:
     print("Invalid")
-
-
