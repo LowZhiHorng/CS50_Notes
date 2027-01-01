@@ -56,6 +56,6 @@ url = input("URL: ").strip()
 
 # Case 10 (limited char)
 if matches := re.search(
-    r"^(?:https?://)?(?:www\.)?twitter\.com/([a-z0-9_]+)$", url, re.IGNORECASE
+    r"^(?:https?://)?(?:www\.)?twitter\.com/([a-z0-9_]+)", url, re.IGNORECASE
 ):
     print(f"Username: {matches.group(1)}")
