@@ -31,7 +31,6 @@ else:
 # Introducing re (regular expression -- pattern)
 import re
 
-
 email = input("What's your email? ").strip()
 
 # Case 1

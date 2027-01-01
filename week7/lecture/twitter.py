@@ -16,7 +16,6 @@ print(f"Username: {username}")
 
 import re
 
-
 url = input("URL: ").strip()
 
 # Case 3 (using re.sub)
@@ -38,7 +37,9 @@ if matches := re.search(r"^(https?://)?(www\.)?twitter\.com/(.+)$", url, re.IGNO
     print(f"Username: {matches.group(3)}")
 
 # Case 7 (Using (?:...) to ignore capture)
-if matches := re.search(r"^(?:https?://)?(?:www\.)?twitter\.com/(.+)$", url, re.IGNORECASE):
+if matches := re.search(
+    r"^(?:https?://)?(?:www\.)?twitter\.com/(.+)$", url, re.IGNORECASE
+):
     print(f"Username: {matches.group(1)}")
 
 # Case 8 (for multiple domain, ignore catch)
