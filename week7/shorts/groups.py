@@ -16,12 +16,13 @@ def main():
         print("Invalid")
 
     # Case 2
-    # M
+    # Naming a capture group using ?P<...> inside a ()
     pattern = r"^(?P<country_code>\+\d{1,3}) \d{3}-\d{3}-\d{4}$"
     number = input("Number: ")
 
     match = re.search(pattern, number)
     if match:
+        # Group index changes to the name, in str form
         country_code = match.group("country_code")
         print(locations[country_code])
     else:
