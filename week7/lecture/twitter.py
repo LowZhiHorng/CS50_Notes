@@ -26,5 +26,5 @@ url = input("URL: ").strip()
 
 # Case 4 (using re.sub)
 # re.sub(pattern, repl, string, count=0, flags=0)
-username = re.sub(r"^https?://twitter\.com/", "", url)
+username = re.sub(r"^(https?://(www\.)?twitter\.com/", "", url)
 print(f"Username: {username}")
