@@ -29,33 +29,33 @@ url = input("URL: ").strip()
 # print(f"Username: {username}")
 
 # # Case 5 (using re.search)
-# matches = re.search(r"^https?://(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE)
+# matches = re.search(r"^(https?://)?(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE)
 # if matches:
 #     print(f"Username: {matches.group(3)}")
 
 # # Case 6
-# if matches := re.search(r"^https?://(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE):
+# if matches := re.search(r"^(https?://)?(www\.)?twitter\.com/(.+)$", url, re.IGNORECASE):
 #     print(f"Username: {matches.group(3)}")
 
 # # Case 7 (Using (?:...) to ignore capture)
-# if matches := re.search(r"^https?://(?:www\.)?twitter\.com/(.+)$", url, re.IGNORECASE):
+# if matches := re.search(r"^(?:https?://)?(?:www\.)?twitter\.com/(.+)$", url, re.IGNORECASE):
 #     print(f"Username: {matches.group(1)}")
 
 # # Case 8 (for multiple domain, ignore catch)
 # if matches := re.search(
-#     r"^https?://(?:www\.)?twitter\.(?:com|org)/(.+)$", url, re.IGNORECASE
+#     r"^(?:https?://)?(?:www\.)?twitter\.(?:com|org)/(.+)$", url, re.IGNORECASE
 # ):
 #     print(f"Username: {matches.group(1)}")
 
 # # Case 9 (multiple domain, catch to compare)
 # if matches := re.search(
-#     r"^https?://(?:www\.)?twitter\.(.+)/(.+)$", url, re.IGNORECASE
+#     r"^(?:https?://)?(?:www\.)?twitter\.(.+)/(.+)$", url, re.IGNORECASE
 # ):
 #     if matches.group(1) == "com":
 #         print(f"Username: {matches.group(1)}")
 
 # Case 10 (limited char)
 if matches := re.search(
-    r"^https?://(?:www\.)?twitter\.com/([a-z0-9_]+)$", url, re.IGNORECASE
+    r"^(?:https?://)?(?:www\.)?twitter\.com/([a-z0-9_]+)$", url, re.IGNORECASE
 ):
     print(f"Username: {matches.group(1)}")
