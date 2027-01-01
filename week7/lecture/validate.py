@@ -41,7 +41,7 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Introducing patterns
+# Introducing patterns --part1
 # . == any char except newline
 # * == 0 or more repetitions
 # + == 1 or more repetitions
@@ -67,8 +67,11 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 4 (
-if re.search(r".+@.+\.edu", email):
+# Case 5 (
+# Introducing pattern --part2
+# ^ == matches start of string
+# $ == mathes end of string // newline at the end of string
+if re.search(r"^.+@.+\.edu$", email):
     print("Valid")
 else:
     print("Invalid")
