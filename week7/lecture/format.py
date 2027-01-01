@@ -40,8 +40,14 @@ name = input("What's your name? ").strip()
 #     name = matches.group(2) + " " + matches.group(1)
 # print(f"Hello, {name}")
 
-# Case 5 (removing MULTIPLE space after ,)
-matches = re.search(r"^(.+), *(.+)$", name)
-if matches:
+# # Case 6 (removing MULTIPLE space after ,)
+# matches = re.search(r"^(.+), *(.+)$", name)
+# if matches:
+#     name = matches.group(2) + " " + matches.group(1)
+# print(f"Hello, {name}")
+
+# Case 7
+# Introducing walrus operation (:=)
+if matches := re.search(r"^(.+), *(.+)$", name):
     name = matches.group(2) + " " + matches.group(1)
 print(f"Hello, {name}")
