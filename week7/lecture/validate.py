@@ -93,19 +93,36 @@ email = input("What's your email? ").strip()
 # else:
 #     print("Invalid")
 
-# Case 8
-# Introducing pattern --part4
-# \d == decimal digit
-# \D == NOT a decimal digit
-# \s == whitespace char
-# \S == NOT a whitespace char
-# \w == word char (including num and _)
-# \W == NOT a word char
-# A|B == either A or B
-# (...) == a group
-# (?:...) == non capturing version
-# For putting space in pattern, use [a-zA-Z0-9_ ]+ or (\w|\s)+
-if re.search(r"^\w+@\w+\.edu$", email):
+# # Case 8
+# # Introducing pattern --part4
+# # \d == decimal digit
+# # \D == NOT a decimal digit
+# # \s == whitespace char
+# # \S == NOT a whitespace char
+# # \w == word char (including num and _)
+# # \W == NOT a word char
+# # A|B == either A or B
+# # (...) == a group
+# # (?:...) == non capturing version
+# # For putting space in pattern, use [a-zA-Z0-9_ ]+ or (\w|\s)+
+# if re.search(r"^\w+@\w+\.edu$", email):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# # Case 9
+# if re.search(r"^\w+@\w+\.edu$", email.lower()):
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+# Case 10 (recall back re.search flags parm)
+# re.search(pattern, string, flags=0)
+# flags can be:
+# 1. re.IGNORECASE
+# 2. re.MULTILINE
+# 3. re.DOTALL
+if re.search(r"^\w+@\w+\.edu$", email, re.IGNORECASE):
     print("Valid")
 else:
     print("Invalid")
