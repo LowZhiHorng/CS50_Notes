@@ -1,5 +1,6 @@
 # Reading csv file
 # Case 1
+import csv
 with open("students.csv") as file:
     for line in file:
         # Getting a list, separated by ","
@@ -133,7 +134,6 @@ for student in sorted(students, key=lambda student: student["name"]):
 
 
 # Introducing csv library to read csv
-import csv
 
 students = []
 
@@ -176,7 +176,6 @@ for student in sorted(students, key=lambda student: student["name"]):
 
 
 # Write data to csv file
-import csv
 
 name = input("What's your name? ")
 home = input("Where's your home? ")

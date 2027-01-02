@@ -75,6 +75,7 @@ for name in sorted(names):
 
 # Case 4 (simpler sorted)
 with open("names.txt") as file:
+    # Can use sorted() because file is iterable object
     for line in sorted(file):
         print("hello,", line.rstrip())
 

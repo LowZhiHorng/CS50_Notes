@@ -12,10 +12,12 @@ def main():
         # Introducing csv.DictWriter
         # Case 1
         writer = csv.DictWriter(
-            analysis, fieldnames=["id", "english_title", "japanese_title", "brightness"]
+            analysis, fieldnames=["id", "english_title",
+                                  "japanese_title", "brightness"]
         )
         # Case 2 (copying from reader fieldname)
-        writer = csv.DictWriter(analysis, fieldnames=reader.fieldnames + ["brightness"])
+        writer = csv.DictWriter(
+            analysis, fieldnames=reader.fieldnames + ["brightness"])
 
         # .writeheader(write the header according to previous defined fieldname)
         writer.writeheader()
