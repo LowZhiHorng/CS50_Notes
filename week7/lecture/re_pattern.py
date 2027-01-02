@@ -4,3 +4,5 @@
 # ? == 0 or 1 repetition
 # {m} == m repetitions
 # {m,n} == m-n repetitions
+# ^ == matches start of string
+# $ == mathes end of string // newline at the end of string
