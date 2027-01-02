@@ -6,3 +6,5 @@
 # {m,n} == m-n repetitions
 # ^ == matches start of string
 # $ == mathes end of string // newline at the end of string
+# [] == set of characters
+# [^] == complementing the set (char that we don't want)
