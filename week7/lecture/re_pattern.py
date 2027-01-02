@@ -3,6 +3,7 @@
 # Match from start of string
 # 3. re.fullmatch(pattern, string, flags=0)
 # Match from the start until the end of string
+# 4. re.sub(pattern, repl, string, count=0, flags=0)
 
 
 # . == any char except newline
