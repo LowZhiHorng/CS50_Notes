@@ -1,3 +1,6 @@
+# re.search(pattern, string, flags=0)
+
+
 # . == any char except newline
 # * == 0 or more repetitions
 # + == 1 or more repetitions
@@ -18,3 +21,11 @@
 # (...) == a group
 # (?:...) == non capturing version
 # For putting space in pattern, use [a-zA-Z0-9_ ]+ or (\w|\s)+
+
+
+# flags can be:
+# 1. re.IGNORECASE == Makes matching case-insensitive.
+# 2. re.MULTILINE == Makes ^ and $ match at the start/end of each line, not just the whole string.
+# 3. re.DOTALL == Makes . match any character, including newlines.
+# 4. re.VERBOSE == Lets you write more readable patterns with whitespace and comments.
+# 5. re.ASCII == Makes \w, \s, etc. match only ASCII characters.
