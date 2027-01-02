@@ -1,4 +1,8 @@
-# re.search(pattern, string, flags=0)
+# 1. re.search(pattern, string, flags=0)
+# 2. re.match(pattern, string, flags=0)
+# Match from start of string
+# 3. re.fullmatch(pattern, string, flags=0)
+# Match from the start until the end of string
 
 
 # . == any char except newline
