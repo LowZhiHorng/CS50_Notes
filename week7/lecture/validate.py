@@ -59,14 +59,20 @@ if re.search("..*@..*", email):
 else:
     print("Invalid")
 
-# Case 4 (Using "\" to escape . from any char, can also be done to others)
+# Case 4
+if re.search(".+@.+", email):
+    print("Valid")
+else:
+    print("Invalid")
+
+# Case 5 (Using "\" to escape . from any char, can also be done to others)
 # Introducing raw string "r" -- pass in exactly what it is, instead of "f" --format string
 if re.search(r".+@.+\.edu", email):
     print("Valid")
 else:
     print("Invalid")
 
-# Case 5 (Set start and end for search)
+# Case 6 (Set start and end for search)
 # Introducing pattern --part2
 # ^ == matches start of string
 # $ == mathes end of string // newline at the end of string
@@ -75,7 +81,7 @@ if re.search(r"^.+@.+\.edu$", email):
 else:
     print("Invalid")
 
-# Case 6 (excluding unwanted char)
+# Case 7 (excluding unwanted char)
 # Introducing pattern --part3
 # [] == set of characters
 # [^] == complementing the set (char that we don't want)
@@ -84,7 +90,7 @@ if re.search(r"^[^@]+@[^@]+\.edu$", email):
 else:
     print("Invalid")
 
-# Case 7 (Only include what we want)
+# Case 8 (Only include what we want)
 # Introducing "-" for a continuous stuff
 # Like a-z, A-Z, 0-9
 if re.search(r"^[a-zA-Z0-9_]+@[a-zA-Z0-9_]+\.edu$", email):
@@ -92,7 +98,7 @@ if re.search(r"^[a-zA-Z0-9_]+@[a-zA-Z0-9_]+\.edu$", email):
 else:
     print("Invalid")
 
-# Case 8
+# Case 9
 # Introducing pattern --part4
 # \d == decimal digit
 # \D == NOT a decimal digit
@@ -109,13 +115,13 @@ if re.search(r"^\w+@\w+\.edu$", email):
 else:
     print("Invalid")
 
-# Case 9
+# Case 10
 if re.search(r"^\w+@\w+\.edu$", email.lower()):
     print("Valid")
 else:
     print("Invalid")
 
-# Case 10 (recall back re.search flags parm)
+# Case 11 (recall back re.search flags parm)
 # re.search(pattern, string, flags=0)
 # flags can be:
 # 1. re.IGNORECASE
@@ -126,26 +132,26 @@ if re.search(r"^\w+@\w+\.edu$", email, re.IGNORECASE):
 else:
     print("Invalid")
 
-# Case 11 (using () and ? )
+# Case 12 (using () and ? )
 # ? add at the back or certain arg
 if re.search(r"^\w+@(\w+\.)?\w+\.edu$", email, re.IGNORECASE):
     print("Valid")
 else:
     print("Invalid")
 
-# Case 12 (adding . at username part)
+# Case 13 (adding . at username part)
 if re.search(r"^[a-zA-Z0-9_\.]+@(\w+\.)?\w+\.edu$", email, re.IGNORECASE):
     print("Valid")
 else:
     print("Invalid")
 
-# Case 13 (adding . at username part)
+# Case 14 (adding . at username part)
 if re.search(r"^(\w|\.)+@(\w+\.)?\w+\.edu$", email, re.IGNORECASE):
     print("Valid")
 else:
     print("Invalid")
 
-# Case 14 (Simplified modern pattern for email validation)
+# Case 15 (Simplified modern pattern for email validation)
 pattern = r"^[a-zA-Z0-9.!#$%&'^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$"
 
 # MORE RE FUNCTION
