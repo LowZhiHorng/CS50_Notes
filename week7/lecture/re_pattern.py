@@ -4,6 +4,11 @@
 # 3. re.fullmatch(pattern, string, flags=0)
 # Match from the start until the end of string
 # 4. re.sub(pattern, repl, string, count=0, flags=0)
+# Act like .replace() and .removeprefix(), but using re patterns
+# 5. re.split(pattern, string, maxsplit=0, flags=0)
+# Split using multiple char
+# 6. re.findall(pattern, string, flags=0)
+# Find all string which have the same pattern across all text
 
 
 # . == any char except newline
